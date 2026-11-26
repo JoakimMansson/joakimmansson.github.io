@@ -1,13 +1,27 @@
----
-layout: default
-title: 404 - Page not found
-permalink: /404.html
----
-
-<div class="text-center">
-  <h1>Whoops, this page doesn't exist.</h1>
-  <h1>Move along. (404 error)</h1>
-  <br/>
-
-  <img src="{{ 'assets/img/404-southpark.jpg' | relative_url }}" alt="Not found" />
-</div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>404 — page not found · Joakim Månsson</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="/favicon.ico">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=JetBrains+Mono&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0; min-height: 100vh; display: grid; place-items: center;
+      background: #0b0d12; color: #edeae3; text-align: center;
+      font-family: "Syne", system-ui, sans-serif;
+    }
+    p.code { font-size: clamp(5rem, 20vw, 12rem); margin: 0; font-weight: 800; color: transparent; -webkit-text-stroke: 2px #a9cceb; }
+    p.msg { color: #8b94a3; font-family: "JetBrains Mono", monospace; font-size: 0.95rem; }
+    a { color: #e8a33d; text-decoration: none; border-bottom: 1px solid rgba(232,163,61,.4); }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="code">404</p>
+    <p class="msg">no signal at this address. <a href="/">return to base</a></p>
+  </main>
+</body>
+</html>

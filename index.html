@@ -1,10 +1,387 @@
----
-layout: home
-title: Hello World!
-subtitle: My name is Joakim.
----
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Joakim Månsson — Artificial Intelligence &amp; Systems Engineering</title>
+  <meta name="description" content="Joakim Månsson — AI engineer working where machine learning meets physical systems. Solar-powered vehicles, drone autonomy, 5G optimization. MSc in Artificial Intelligence, Halmstad University.">
+  <meta name="author" content="Joakim Månsson">
+  <link rel="canonical" href="https://joakimmansson.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Joakim Månsson — Artificial Intelligence & Systems Engineering">
+  <meta property="og:description" content="AI engineer working where machine learning meets physical systems: solar cars, drones, 5G networks.">
+  <meta property="og:url" content="https://joakimmansson.github.io/">
+  <meta property="og:image" content="https://joakimmansson.github.io/assets/img/me.jpeg">
+  <meta name="theme-color" content="#0b0d12">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Familjen+Grotesk:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="cursor-light" id="cursorLight" aria-hidden="true"></div>
 
-Currently pursuing my Masters Degree in Artificial Intelligence at Halmstad University. I am interested in the broad areas of artificial intelligence, including: practical statistics for data science, transfer learning, and optimization, to name a few.
+  <header class="site-nav" id="siteNav">
+    <a class="nav-mark" href="#top" aria-label="Joakim Månsson, back to top">
+      <svg viewBox="0 0 44 44" width="30" height="30" aria-hidden="true">
+        <path d="M6 34 V14 a4 4 0 0 1 4-4 h6" fill="none" stroke="currentColor" stroke-width="3"/>
+        <path d="M38 10 v24" fill="none" stroke="currentColor" stroke-width="3"/>
+        <circle cx="31" cy="12" r="2.4" fill="var(--amber)"/>
+      </svg>
+      <span>Joakim Månsson</span>
+    </a>
+    <nav aria-label="Primary">
+      <ul id="navLinks">
+        <li><a href="#work">Work</a></li>
+        <li><a href="#journey">Journey</a></li>
+        <li><a href="#expertise">Expertise</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a class="nav-cv" href="/assets/CV_Joakim_Mansson.pdf">CV</a></li>
+      </ul>
+    </nav>
+  </header>
 
-<hr class="post-divider">
-<hr class="post-divider">
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top">
+      <canvas id="neuralField" aria-hidden="true"></canvas>
+      <div class="hero-inner">
+        <p class="hero-coords" id="heroCoords" aria-label="Based in Halmstad, Sweden">
+          <span class="mono">56.6757° N&nbsp;&nbsp;12.8560° E</span> — Halmstad, Sweden
+        </p>
+        <h1 class="hero-name" aria-label="Joakim Månsson">
+          <span class="name-line"><span class="name-word">Joakim</span></span>
+          <span class="name-line"><span class="name-word">Månsson</span></span>
+        </h1>
+        <p class="hero-role">
+          I work on
+          <span class="scramble" id="scramble" aria-hidden="true">artificial intelligence</span>
+          <span class="sr-only">artificial intelligence, embedded systems, optimization, machine learning and autonomous vehicles.</span>
+        </p>
+        <p class="hero-lede">
+          Master's student in Artificial Intelligence at Halmstad University. I write software
+          for things that have to work in the real world: a solar-powered race car, a fleet of
+          drones, a radio access network.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#work">See selected work</a>
+          <a class="btn btn-ghost" href="#journey">Follow the journey</a>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#about" aria-label="Scroll to About">
+        <span class="cue-line" aria-hidden="true"></span>
+        <span class="cue-label mono">scroll</span>
+      </a>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="about" id="about" aria-labelledby="aboutTitle">
+      <div class="about-grid">
+        <figure class="portrait rv" data-rv-delay="100">
+          <img src="/assets/img/me.jpeg" alt="Portrait of Joakim Månsson" width="640" height="640" loading="lazy">
+          <figcaption class="mono">Halmstad → Seoul → Porto Alegre → Stockholm</figcaption>
+        </figure>
+        <div class="about-text">
+          <h2 class="section-title rv" id="aboutTitle">Engineer first,<span class="title-break"></span>intelligence second</h2>
+          <p class="lead rv" data-rv-delay="80">
+            My name is Joakim Månsson. I'm currently pursuing my master's degree in Artificial
+            Intelligence at Halmstad University, after years of building systems that move:
+            vehicle control software, drone communication stacks, network optimization algorithms.
+          </p>
+          <p class="rv" data-rv-delay="160">
+            What keeps me interested is the boundary where learned models meet physical
+            constraints. A neural network in a race car shares almost nothing with one in a
+            notebook — it has to survive heat, vibration, latency budgets and drivers who
+            expect it not to fail. That constraint is where I like to work.
+          </p>
+          <p class="rv" data-rv-delay="220">
+            My areas of focus: practical statistics for data science, transfer learning,
+            and optimization.
+          </p>
+          <ul class="about-facts rv" data-rv-delay="300" aria-label="Quick facts">
+            <li><span class="fact-k">Degree</span><span>MSc, Artificial Intelligence</span></li>
+            <li><span class="fact-k">University</span><span>Halmstad, Sweden</span></li>
+            <li><span class="fact-k">Exchange</span><span>Korea University, Seoul</span></li>
+            <li><span class="fact-k">Languages</span><span>English, Swedish</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SELECTED WORK ============ -->
+    <section class="work" id="work" aria-labelledby="workTitle">
+      <div class="work-head">
+        <h2 class="section-title rv" id="workTitle">Selected&nbsp;work</h2>
+        <p class="section-intro rv" data-rv-delay="80">Three projects where software met hardware, deadlines, and physics.</p>
+      </div>
+
+      <article class="case case-solar rv">
+        <div class="case-meta">
+          <span class="mono">2022–2023</span>
+          <span>Halmstad University Solar Team</span>
+          <span class="case-role">Low Voltage Engineer · Software lead</span>
+        </div>
+        <div class="case-body">
+          <h3 class="case-title"><a href="https://husolarteam.com/" target="_blank" rel="noopener">Nuna — software for a solar race car</a></h3>
+          <p>
+            I joined HUST as a Low Voltage Engineer and ended up responsible for all of the
+            software in a purely solar-powered vehicle, built over two years to compete in the
+            Bridgestone World Solar Challenge in the Australian outback.
+          </p>
+          <p>
+            The core of it was the electrical control unit: driver input through the steering
+            wheel, motor control, regenerative braking, drive-mode selection, safety management
+            and battery monitoring, all in one embedded system. Alongside it I built a wireless
+            data transmission system so the support crew could watch critical vehicle telemetry
+            from the chase car, hundreds of kilometers from anything that could repair it.
+          </p>
+          <ul class="case-facts" aria-label="Results">
+            <li><strong class="stat" data-count="1070">1070</strong><span>km driven across Australia</span></li>
+            <li><strong class="stat" data-count="0">0</strong><span>electrical issues</span></li>
+            <li><strong class="stat" data-count="2">2</strong><span>years of development</span></li>
+          </ul>
+        </div>
+        <div class="case-visual">
+          <figure class="case-img tilt">
+            <img src="/assets/img/HUST4.jpg" alt="The solar vehicle during a pre-test drive" width="1600" height="1067" loading="lazy">
+            <figcaption>Pre-test drive.</figcaption>
+          </figure>
+          <figure class="case-img tilt small">
+            <img src="/assets/img/HUST7.jpg" alt="Electrical assembly work inside the solar vehicle" width="640" height="480" loading="lazy">
+            <figcaption>Electrical fixing.</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <article class="case case-drone rv">
+        <div class="case-meta">
+          <span class="mono">2023</span>
+          <span>SkyDrones</span>
+          <span class="case-role">Software engineering intern · Porto Alegre, Brazil</span>
+        </div>
+        <div class="case-body">
+          <h3 class="case-title">Autonomy in a drone stack</h3>
+          <p>
+            At SkyDrones in Porto Alegre I implemented a CAN communication system between the
+            flight hardware — one that brought significant cost savings to both the company and
+            its customers.
+          </p>
+          <p>
+            The rest of the work lived in the autonomy layer: developing and refining algorithms
+            like obstacle avoidance, and integrating new features upstream into ArduPilot, the
+            open-source flight software the company's drones run on.
+          </p>
+        </div>
+        <div class="case-visual">
+          <figure class="case-img tilt">
+            <img src="/assets/img/Skydrones3.jpg" alt="SkyDrones UAV hardware" width="1280" height="960" loading="lazy">
+            <figcaption>SkyDrones test airframe.</figcaption>
+          </figure>
+          <figure class="case-img tilt small">
+            <img src="/assets/img/Skydrones1.jpg" alt="SkyDrones team at work" width="1600" height="1067" loading="lazy">
+            <figcaption>Integration work in Porto Alegre.</figcaption>
+          </figure>
+        </div>
+      </article>
+
+      <article class="case case-huawei rv">
+        <div class="case-meta">
+          <span class="mono">Dec 2023</span>
+          <span>Huawei Hackathon</span>
+          <span class="case-role">Team competitor · Stockholm, Sweden</span>
+        </div>
+        <div class="case-body">
+          <h3 class="case-title">Optimizing a 5G network in 24 hours</h3>
+          <p>
+            Huawei's hackathon put 73 teams in a room and asked them to deploy computing into a
+            Radio Access Network as efficiently as possible. Our team wrote an optimization
+            algorithm for placing RAN computations across the 5G network topology.
+          </p>
+          <p>
+            We placed <strong>5th of 73</strong>. It was a challenging, rewarding experience
+            packed with learning — even if programming for 24 hours straight was absolutely
+            exhausting.
+          </p>
+          <p class="case-link"><a href="/assets/Qualification_task_description-Huawei-Hackathon.pdf">Read the qualification task&nbsp;PDF</a></p>
+        </div>
+        <div class="case-visual">
+          <figure class="case-img tilt">
+            <img src="/assets/img/Huawei-Hackathon.jpeg" alt="The team at Huawei Hackathon 2023 in Stockholm" width="1600" height="1067" loading="lazy">
+            <figcaption>24 hours in, Stockholm.</figcaption>
+          </figure>
+        </div>
+      </article>
+    </section>
+
+    <!-- ============ JOURNEY / TIMELINE ============ -->
+    <section class="journey" id="journey" aria-labelledby="journeyTitle">
+      <h2 class="section-title rv" id="journeyTitle">The journey</h2>
+      <p class="section-intro rv" data-rv-delay="80">Education, exchange semesters and industry work, in order.</p>
+
+      <ol class="rail" id="rail">
+        <li class="rail-entry rv">
+          <span class="rail-year mono" aria-hidden="true">2020</span>
+          <div class="rail-card">
+            <img src="/assets/img/Halmstad-University2.jpeg" alt="" width="1400" height="933" loading="lazy">
+            <h3>Halmstad University</h3>
+            <p class="rail-tag mono">MSc · Halmstad, Sweden</p>
+            <p>
+              Began the Master of Science in Computer Science and Engineering. Coursework in
+              linear algebra, calculus, advanced programming, real-time embedded systems and
+              artificial intelligence.
+            </p>
+          </div>
+        </li>
+        <li class="rail-entry rv">
+          <span class="rail-year mono" aria-hidden="true">2022</span>
+          <div class="rail-card">
+            <img src="/assets/img/HUST6.jpg" alt="" width="1600" height="1067" loading="lazy">
+            <h3>Halmstad University Solar Team</h3>
+            <p class="rail-tag mono">Low Voltage Engineer · software lead</p>
+            <p>
+              Two years building the software for a solar-powered competition vehicle — ECU,
+              motor control, telemetry — ending with 1070&nbsp;km across Australia and zero
+              electrical issues.
+            </p>
+          </div>
+        </li>
+        <li class="rail-entry rv">
+          <span class="rail-year mono" aria-hidden="true">2023</span>
+          <div class="rail-card">
+            <img src="/assets/img/Skydrones2.jpg" alt="" width="1600" height="1067" loading="lazy">
+            <h3>SkyDrones</h3>
+            <p class="rail-tag mono">Internship · Porto Alegre, Brazil</p>
+            <p>
+              Implemented a CAN communication system for drones, developed obstacle-avoidance
+              algorithms, and contributed features to the ArduPilot open-source flight stack.
+            </p>
+          </div>
+        </li>
+        <li class="rail-entry rv">
+          <span class="rail-year mono" aria-hidden="true">2023</span>
+          <div class="rail-card">
+            <img src="/assets/img/Huawei-Hackathon2.jpeg" alt="" width="1400" height="933" loading="lazy">
+            <h3>Huawei Hackathon</h3>
+            <p class="rail-tag mono">5th of 73 teams · Stockholm</p>
+            <p>
+              Optimized the deployment of Radio Access Network computation in a 5G context,
+              live in 24 hours.
+            </p>
+          </div>
+        </li>
+        <li class="rail-entry rv">
+          <span class="rail-year mono" aria-hidden="true">2024</span>
+          <div class="rail-card">
+            <img src="/assets/img/Korea-University2.jpg" alt="" width="1600" height="1067" loading="lazy">
+            <h3>Korea University</h3>
+            <p class="rail-tag mono">Exchange semester · Seoul, South Korea</p>
+            <p>
+              One semester of AI coursework: optimization theory, neural networks, artificial
+              intelligence in healthcare, and computer vision.
+            </p>
+          </div>
+        </li>
+        <li class="rail-entry rv now">
+          <span class="rail-year mono" aria-hidden="true">now</span>
+          <div class="rail-card">
+            <h3>Master's in Artificial Intelligence</h3>
+            <p class="rail-tag mono">Halmstad, Sweden</p>
+            <p>
+              Writing a master's thesis in AI, going deeper on transfer learning, statistics
+              for data science, and optimization.
+            </p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ EXPERTISE ============ -->
+    <section class="expertise" id="expertise" aria-labelledby="expertiseTitle">
+      <h2 class="section-title rv" id="expertiseTitle">Expertise</h2>
+      <p class="section-intro rv" data-rv-delay="80">
+        Three clusters, one map. Hover a node to see where it sits.
+      </p>
+
+      <div class="sky-wrap rv" data-rv-delay="140">
+        <svg class="sky" viewBox="0 0 1200 620" role="img" aria-label="Skill map organized in three clusters: intelligence, systems and foundations">
+          <g class="links" aria-hidden="true">
+            <!-- intelligence cluster -->
+            <g class="cluster c-int" tabindex="0" aria-label="Intelligence cluster">
+              <line x1="250" y1="150" x2="370" y2="240"/><line x1="370" y1="240" x2="210" y2="330"/>
+              <line x1="250" y1="150" x2="210" y2="330"/><line x1="370" y1="240" x2="500" y2="170"/>
+              <line x1="250" y1="150" x2="150" y2="240"/>
+              <circle class="hub" cx="370" cy="240" r="7"/>
+              <g class="node"><circle cx="250" cy="150" r="4.5"/><text x="250" y="132">Neural networks</text></g>
+              <g class="node"><circle cx="150" cy="240" r="4.5"/><text x="150" y="268">Deep learning</text></g>
+              <g class="node"><circle cx="500" cy="170" r="4.5"/><text x="500" y="152">Computer vision</text></g>
+              <g class="node"><circle cx="210" cy="330" r="4.5"/><text x="210" y="358">Transfer learning</text></g>
+              <g class="node"><circle cx="430" cy="150" r="4.5"/><text x="430" y="120">AI in healthcare</text></g>
+              <line x1="370" y1="240" x2="430" y2="150"/>
+              <text class="cluster-label" x="315" y="70">Intelligence</text>
+            </g>
+            <!-- systems cluster -->
+            <g class="cluster c-sys" tabindex="0" aria-label="Systems cluster">
+              <line x1="760" y1="330" x2="880" y2="240"/><line x1="760" y1="330" x2="640" y2="250"/>
+              <line x1="760" y1="330" x2="760" y2="460"/><line x1="880" y1="240" x2="1010" y2="300"/>
+              <line x1="640" y1="250" x2="700" y2="140"/>
+              <circle class="hub" cx="760" cy="330" r="7"/>
+              <g class="node"><circle cx="640" cy="250" r="4.5"/><text x="640" y="232">CAN communication</text></g>
+              <g class="node"><circle cx="880" cy="240" r="4.5"/><text x="880" y="222">Embedded systems</text></g>
+              <g class="node"><circle cx="700" cy="140" r="4.5"/><text x="700" y="122">Real-time systems</text></g>
+              <g class="node"><circle cx="760" cy="460" r="4.5"/><text x="760" y="488">Vehicle control · ECU</text></g>
+              <g class="node"><circle cx="1010" cy="300" r="4.5"/><text x="1010" y="328">Wireless telemetry</text></g>
+              <text class="cluster-label" x="815" y="70">Systems</text>
+            </g>
+            <!-- foundations cluster -->
+            <g class="cluster c-fnd" tabindex="0" aria-label="Foundations cluster">
+              <line x1="520" y1="480" x2="400" y2="540"/><line x1="520" y1="480" x2="620" y2="560"/>
+              <line x1="520" y1="480" x2="500" y2="380"/><line x1="400" y1="540" x2="620" y2="560"/>
+              <circle class="hub" cx="520" cy="480" r="7"/>
+              <g class="node"><circle cx="500" cy="380" r="4.5"/><text x="500" y="362">Optimization theory</text></g>
+              <g class="node"><circle cx="400" cy="540" r="4.5"/><text x="400" y="568">Linear algebra</text></g>
+              <g class="node"><circle cx="620" cy="560" r="4.5"/><text x="620" y="588">Calculus</text></g>
+              <g class="node"><circle cx="740" cy="520" r="4.5"/><text x="740" y="548">Statistics for data science</text></g>
+              <line x1="620" y1="560" x2="740" y2="520"/>
+              <text class="cluster-label" x="495" y="612">Foundations</text>
+            </g>
+            <!-- cross links -->
+            <g class="cross" aria-hidden="true">
+              <line x1="210" y1="330" x2="400" y2="540"/>
+              <line x1="500" y1="380" x2="520" y2="480"/>
+              <line x1="370" y1="240" x2="520" y2="480"/>
+              <line x1="760" y1="330" x2="520" y2="480"/>
+            </g>
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact" id="contact" aria-labelledby="contactTitle">
+      <p class="contact-kicker rv">Currently open to AI engineering roles, thesis collaborations and interesting conversations.</p>
+      <h2 class="contact-title rv" id="contactTitle" data-rv-delay="60">
+        <span class="c-line"><span>Let's build something</span></span>
+        <span class="c-line"><span>that <em>works.</em></span></span>
+      </h2>
+      <ul class="contact-links rv" data-rv-delay="160" aria-label="Contact and profiles">
+        <li><a href="mailto:joakim.manzzon@gmail.com"><span class="k mono">Email</span><span class="v">joakim.manzzon@gmail.com</span><span class="a" aria-hidden="true">↗</span></a></li>
+        <li><a href="https://github.com/joakimmansson" target="_blank" rel="noopener"><span class="k mono">GitHub</span><span class="v">github.com/joakimmansson</span><span class="a" aria-hidden="true">↗</span></a></li>
+        <li><a href="https://linkedin.com/in/joakim-mansson" target="_blank" rel="noopener"><span class="k mono">LinkedIn</span><span class="v">in/joakim-mansson</span><span class="a" aria-hidden="true">↗</span></a></li>
+        <li><a href="/assets/CV_Joakim_Mansson.pdf"><span class="k mono">CV</span><span class="v">Download PDF</span><span class="a" aria-hidden="true">↗</span></a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© <span id="year">2026</span> Joakim Månsson</span>
+    <span class="mono">Designed and coded by hand — no template</span>
+    <a href="#top">Back to top ↑</a>
+  </footer>
+
+  <script src="/assets/js/neural-field.js" defer></script>
+  <script src="/assets/js/main.js" defer></script>
+</body>
+</html>
